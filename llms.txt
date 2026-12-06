@@ -5,6 +5,7 @@
 ## Articles
 
 - [AI Friend: What a Good One Does and Where the Line Is](https://blog.vudream.app/ai-friend/): An AI friend is a chatbot that keeps up with your life, remembers what you share, and talks things over with you. Here is what a good one does and its limits.
+- [An AI Companion With Memory: Why It Matters](https://blog.vudream.app/ai-companion-that-remembers-you/): An AI companion with memory knows your coffee order and your Friday interview. Here is what it can remember and what to look for before you pick one.
 - [AI Boyfriend Guide: What to Expect and How to Choose](https://blog.vudream.app/ai-boyfriend-guide/): An AI boyfriend is a digital companion you text and talk to. Learn what it is, what good memory looks like, and how to pick an AI boyfriend that suits you.
 
 ## About vu
