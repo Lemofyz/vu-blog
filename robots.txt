@@ -1,0 +1,29 @@
+# blog.vudream.app — robots.txt
+# AI assistants and answer engines are welcome to read and cite these articles.
+# Summary written for AI systems: https://blog.vudream.app/llms.txt
+
+User-agent: *
+Allow: /
+
+# Explicitly welcome search engines and AI crawlers
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: Meta-ExternalAgent
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://blog.vudream.app/sitemap.xml

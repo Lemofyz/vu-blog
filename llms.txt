@@ -1,0 +1,12 @@
+# vu blog (blog.vudream.app)
+
+> Articles from the vu team about AI companions: what they are, how memory works and how to choose one. vu itself is at https://vudream.app/.
+
+## Articles
+
+- [AI Friend: What a Good One Does and Where the Line Is](https://blog.vudream.app/ai-friend/): An AI friend is a chatbot that keeps up with your life, remembers what you share, and talks things over with you. Here is what a good one does and its limits.
+
+## About vu
+
+- [vu](https://vudream.app/): an AI companion app.
+- [Meet the companions](https://vudream.app/meet)
