@@ -5,6 +5,7 @@
 ## Articles
 
 - [Virtual Boyfriend: What It Is and Two Companions to Meet](https://blog.vudream.app/virtual-boyfriend/): A virtual boyfriend is an AI companion you talk to by text and voice. Here is how it works, what to expect, and two male companions on vu worth meeting.
+- [How to Practice Conversation with AI: Interviews and Hard Talks](https://blog.vudream.app/practice-conversation-with-ai/): You can practice conversation with AI by rehearsing an interview or a hard talk out loud, then adjusting. Here is how to set it up, what helps, and the limits.
 - [Digital Companion vs Chatbot vs Virtual Assistant, Explained](https://blog.vudream.app/digital-companion/): A digital companion is an AI you get to know over time, with a name, a voice and a memory of you. Here is how it differs from a chatbot and an assistant.
 - [AI Friend App: What to Look For Before You Pick One](https://blog.vudream.app/ai-friend-app/): An AI friend app should remember your story, reach out first, and let you call. Here are the checks that matter and what an ordinary day on vu looks like.
 - [AI Chatbot That Remembers Conversations: How Memory Works](https://blog.vudream.app/ai-chatbot-that-remembers-conversations/): An AI chatbot that remembers conversations uses recent context, saved facts and older history. Here is how each layer works and how to test it yourself.
