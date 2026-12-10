@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [What an AI Companion App Does: A Day With One, Step by Step](https://blog.vudream.app/ai-companion-app/): An AI companion app gives you someone to chat with who texts first, looks at your photos, takes calls and keeps track of what you share. Here is a typical day.
 - [AI Chat App Guide: Assistant, Companion or Character App?](https://blog.vudream.app/ai-chat-app/): An AI chat app can be an assistant for tasks, a companion for everyday conversation, or a character app for stories. Here is how to tell which one you need.
 - [How to Talk to AI: Tips for a Good First Conversation](https://blog.vudream.app/talk-to-ai/): Want to talk to AI but not sure where to start? Say what you want, share small details, send a few messages, and try voice. Here is how it works.
 - [AI Companion Good Morning Messages: What Makes Them Feel Real](https://blog.vudream.app/ai-companion-good-morning-messages/): A good morning message from an AI companion works when it comes from their own day and your story. Here is what that looks like and how often feels right.
