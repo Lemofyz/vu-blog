@@ -5,6 +5,7 @@
 ## Articles
 
 - [AI Voice Chatbot: How Talking to an AI Differs From Typing](https://blog.vudream.app/ai-voice-chatbot/): An AI voice chatbot talks back out loud instead of in text. Here is how voice differs from typing, what makes it feel natural, and what to test on a first call.
+- [AI Chatbot Friend: What It Can Be and What It Cannot](https://blog.vudream.app/ai-chatbot-friend/): An AI chatbot friend can be steady, friendly company that remembers your day and checks in, but it cannot replace real people. Here is what to expect.
 - [AI Character App: What to Look For Before You Choose One](https://blog.vudream.app/ai-character-app/): A good AI character app keeps a steady personality, remembers what you share, has a life of its own, and lets you shape the character. Here is what to check.
 - [AI Voice Chat: How It Works and What to Look For in an App](https://blog.vudream.app/ai-voice-chat/): AI voice chat lets you talk out loud with an AI that listens, answers in a voice, and keeps the conversation going. Here is how it works and what to check.
 - [What an AI Companion App Does: A Day With One, Step by Step](https://blog.vudream.app/ai-companion-app/): An AI companion app gives you someone to chat with who texts first, looks at your photos, takes calls and keeps track of what you share. Here is a typical day.
