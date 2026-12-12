@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [Custom AI Companion: What You Can Shape and What Stays](https://blog.vudream.app/custom-ai-companion/): A custom AI companion lets you change look, voice, name, personality and backstory. Here is what you can shape in vu and what stays when you change the look.
 - [AI Friend Chat: A Simple First Week With a Companion](https://blog.vudream.app/ai-friend-chat/): Want an AI friend to chat with? Here is a simple first week: say hello, test what it remembers, try photos and a voice call, and see if it fits your day.
 - [AI Female Companion: How to Meet Kiki and Sienna on vu](https://blog.vudream.app/ai-female-companion/): An AI female companion on vu is a digital being with her own city and day. Meet Kiki in Los Angeles and Sienna in Austin, and see how to pick the one for you.
 - [AI Voice Chatbot: How Talking to an AI Differs From Typing](https://blog.vudream.app/ai-voice-chatbot/): An AI voice chatbot talks back out loud instead of in text. Here is how voice differs from typing, what makes it feel natural, and what to test on a first call.
