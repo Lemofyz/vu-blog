@@ -5,6 +5,7 @@
 ## Articles
 
 - [AI Companion Online: How to Try One in Your Browser First](https://blog.vudream.app/ai-companion-online/): You can use an AI companion online in a web browser with nothing to install. Here is how it works, what to expect, and when a phone app is the handier choice.
+- [AI Companion App for iPhone: What to Check Before You Download](https://blog.vudream.app/ai-companion-app-iphone/): Looking for an AI companion app on iPhone? Here is what to check first on the App Store page, and how the vu app works on iOS, Android and the web.
 - [AI Companion App on Android: What to Check Before You Install](https://blog.vudream.app/ai-companion-app-android/): Looking for an AI companion app on Android? Here is what to check on the Google Play listing, how memory and voice usually work, and where vu fits in.
 - [Custom AI Companion: What You Can Shape and What Stays](https://blog.vudream.app/custom-ai-companion/): A custom AI companion lets you change look, voice, name, personality and backstory. Here is what you can shape in vu and what stays when you change the look.
 - [AI Friend Chat: A Simple First Week With a Companion](https://blog.vudream.app/ai-friend-chat/): Want an AI friend to chat with? Here is a simple first week: say hello, test what it remembers, try photos and a voice call, and see if it fits your day.
