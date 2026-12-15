@@ -2,7 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blog.vudream.app/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://blog.vudream.app/how-does-ai-chatbot-memory-work/</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://blog.vudream.app/delete-ai-companion-memories/</loc>
