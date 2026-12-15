@@ -5,6 +5,7 @@
 ## Articles
 
 - [How Does AI Chatbot Memory Work? A Plain Explanation](https://blog.vudream.app/how-does-ai-chatbot-memory-work/): AI chatbot memory works in layers: recent messages stay in view in the context window, while older talk is saved as notes the bot can look up later.
+- [Customize AI Companion Personality: What You Can Change](https://blog.vudream.app/customize-ai-companion-personality/): You can usually customize an AI companion's personality by changing its name, traits, way of talking and backstory. Here is what each setting does.
 - [How to Delete AI Companion Memories: Read, Edit, Remove](https://blog.vudream.app/delete-ai-companion-memories/): To delete AI companion memories on vu, open the Memory section in your profile, where you can read, edit or remove them, or tell your companion it is wrong.
 - [AI Male Companion: How to Meet and Choose One on vu](https://blog.vudream.app/ai-male-companion/): An AI male companion is a chatbot with a steady male character who texts, calls and remembers. Here is how to meet Julian and Silas on vu and pick one.
 - [AI Companion Group Chat: How Several Characters Talk Together](https://blog.vudream.app/ai-companion-group-chat/): An AI companion group chat puts several AI characters in one conversation, where they reply to you and to each other. Here is how it works and what to expect.
