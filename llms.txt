@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [AI That Sends You Photos: How vu Companion Photos Work](https://blog.vudream.app/ai-that-sends-you-photos/): On vu, your AI companion sends photos from their day, and you can ask for a selfie or save your own photo so they can take pictures with you in them.
 - [AI Chat and Call: Texting and Talking to the Same Companion](https://blog.vudream.app/ai-chat-call/): Yes, you can text an AI companion and call it too. On vu, the one you chat with and the one you call are the same, with one name, one voice and one memory.
 - [Call AI Characters: How to Talk Out Loud Instead of Typing](https://blog.vudream.app/call-ai-characters/): On vu you can call an AI character and talk out loud the way you would on the phone, on the web or in the app, and they can call you first too.
 - [AI Partner: What It Means Day to Day and How to Keep It Balanced](https://blog.vudream.app/ai-partner/): An AI partner is a chatbot companion you talk with every day. Here is what that looks like, how to set boundaries, and how to keep it balanced with real life.
