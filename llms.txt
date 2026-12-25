@@ -4,6 +4,7 @@
 
 ## Articles
 
+- [How to See What Your AI Remembers: Check, Edit and Add Memories](https://blog.vudream.app/how-to-see-what-your-ai-remembers/): In vu, open your companion's profile and go to the Memory section to read, edit or delete what it remembers, or write in a memory of your own.
 - [AI That Sends You Photos: How vu Companion Photos Work](https://blog.vudream.app/ai-that-sends-you-photos/): On vu, your AI companion sends photos from their day, and you can ask for a selfie or save your own photo so they can take pictures with you in them.
 - [AI Chat and Call: Texting and Talking to the Same Companion](https://blog.vudream.app/ai-chat-call/): Yes, you can text an AI companion and call it too. On vu, the one you chat with and the one you call are the same, with one name, one voice and one memory.
 - [AI Best Friend: How to Set Up a Companion That Gets You](https://blog.vudream.app/ai-best-friend/): An AI best friend is a companion you set up as a friend. Here is how to choose that role, shape their tone, and save inside jokes as memories in vu.
